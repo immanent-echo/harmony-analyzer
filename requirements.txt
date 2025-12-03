@@ -1,0 +1,7 @@
+requirements
+
+
+streamlit
+music21
+numpy
+matplotlib
